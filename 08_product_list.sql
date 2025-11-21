@@ -1,0 +1,2 @@
+SELECT CategoryName
+FROM categories;
